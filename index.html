@@ -13,8 +13,8 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
-            color: #fff;
+            background: linear-gradient(135deg, #2D2A3D, #3D3654, #2D2A3D);
+            color: #e8e4e2;
             user-select: none;
         }
 
@@ -28,12 +28,12 @@
             font-weight: 300;
             letter-spacing: 6px;
             margin-bottom: 8px;
-            opacity: 0.8;
+            color: #d4cfcd;
         }
 
         .subtitle {
             font-size: 14px;
-            opacity: 0.4;
+            color: rgba(212, 207, 205, 0.45);
             letter-spacing: 2px;
             margin-bottom: 40px;
         }
@@ -42,7 +42,7 @@
         .tabs {
             display: flex;
             gap: 4px;
-            background: rgba(255,255,255,0.06);
+            background: rgba(232, 228, 226, 0.06);
             border-radius: 12px;
             padding: 4px;
             margin-bottom: 40px;
@@ -56,7 +56,7 @@
             border-radius: 10px;
             border: none;
             background: transparent;
-            color: rgba(255,255,255,0.5);
+            color: rgba(232, 228, 226, 0.5);
             font-size: 14px;
             cursor: pointer;
             transition: all 0.3s;
@@ -64,12 +64,12 @@
         }
 
         .tab.active {
-            background: rgba(255,255,255,0.12);
-            color: #fff;
+            background: rgba(181, 139, 139, 0.25);
+            color: #e8e4e2;
         }
 
         .tab:hover:not(.active) {
-            color: rgba(255,255,255,0.8);
+            color: rgba(232, 228, 226, 0.8);
         }
 
         /* Timer Ring */
@@ -88,7 +88,7 @@
 
         .timer-ring .bg {
             fill: none;
-            stroke: rgba(255,255,255,0.06);
+            stroke: rgba(232, 228, 226, 0.06);
             stroke-width: 4;
         }
 
@@ -99,9 +99,9 @@
             transition: stroke-dashoffset 0.35s ease, stroke 0.4s ease;
         }
 
-        .timer-ring .progress.work { stroke: #f05454; }
-        .timer-ring .progress.short-break { stroke: #4ecdc4; }
-        .timer-ring .progress.long-break { stroke: #6c63ff; }
+        .timer-ring .progress.work { stroke: #B58B8B; }
+        .timer-ring .progress.short-break { stroke: #8BA8A0; }
+        .timer-ring .progress.long-break { stroke: #7C6F8B; }
 
         .timer-center {
             position: absolute;
@@ -124,7 +124,7 @@
 
         .timer-label {
             font-size: 13px;
-            opacity: 0.4;
+            opacity: 0.5;
             letter-spacing: 1px;
             text-transform: uppercase;
         }
@@ -149,27 +149,27 @@
         }
 
         .btn-primary {
-            background: #f05454;
+            background: #B58B8B;
             color: #fff;
             min-width: 140px;
         }
 
-        .btn-primary:hover { background: #e04545; transform: scale(1.02); }
+        .btn-primary:hover { background: #a37a7a; transform: scale(1.02); }
         .btn-primary:active { transform: scale(0.97); }
 
         .btn-primary.running {
-            background: #4ecdc4;
+            background: #8BA8A0;
         }
 
-        .btn-primary.running:hover { background: #3dbdb5; }
+        .btn-primary.running:hover { background: #7a9690; }
 
         .btn-secondary {
-            background: rgba(255,255,255,0.08);
-            color: rgba(255,255,255,0.6);
+            background: rgba(232, 228, 226, 0.08);
+            color: rgba(232, 228, 226, 0.6);
             padding: 12px 24px;
         }
 
-        .btn-secondary:hover { background: rgba(255,255,255,0.14); color: #fff; }
+        .btn-secondary:hover { background: rgba(232, 228, 226, 0.14); color: #e8e4e2; }
 
         /* Stats */
         .stats {
@@ -177,7 +177,7 @@
             justify-content: center;
             gap: 48px;
             padding-top: 28px;
-            border-top: 1px solid rgba(255,255,255,0.06);
+            border-top: 1px solid rgba(232, 228, 226, 0.08);
         }
 
         .stat-item {
@@ -187,11 +187,12 @@
         .stat-number {
             font-size: 24px;
             font-weight: 300;
+            color: #d4cfcd;
         }
 
         .stat-label {
             font-size: 11px;
-            opacity: 0.35;
+            opacity: 0.45;
             letter-spacing: 1px;
             text-transform: uppercase;
             margin-top: 4px;
@@ -201,20 +202,20 @@
         .settings-toggle {
             background: none;
             border: none;
-            color: rgba(255,255,255,0.25);
+            color: rgba(232, 228, 226, 0.3);
             font-size: 20px;
             cursor: pointer;
             margin-top: 24px;
             transition: color 0.3s;
         }
 
-        .settings-toggle:hover { color: rgba(255,255,255,0.6); }
+        .settings-toggle:hover { color: rgba(232, 228, 226, 0.6); }
 
         .settings-panel {
             display: none;
             margin-top: 20px;
             padding: 24px;
-            background: rgba(255,255,255,0.04);
+            background: rgba(232, 228, 226, 0.04);
             border-radius: 16px;
             max-width: 380px;
             margin-left: auto;
@@ -234,23 +235,23 @@
 
         .settings-row label {
             font-size: 14px;
-            opacity: 0.7;
+            color: rgba(232, 228, 226, 0.7);
         }
 
         .settings-row input {
             width: 64px;
             padding: 6px 10px;
-            border: 1px solid rgba(255,255,255,0.1);
+            border: 1px solid rgba(232, 228, 226, 0.12);
             border-radius: 8px;
-            background: rgba(255,255,255,0.05);
-            color: #fff;
+            background: rgba(232, 228, 226, 0.06);
+            color: #e8e4e2;
             font-size: 14px;
             text-align: center;
         }
 
         .settings-row input:focus {
             outline: none;
-            border-color: rgba(255,255,255,0.3);
+            border-color: rgba(232, 228, 226, 0.3);
         }
 
         /* Notification */
@@ -259,12 +260,13 @@
             top: 24px;
             left: 50%;
             transform: translateX(-50%) translateY(-80px);
-            background: rgba(255,255,255,0.1);
+            background: rgba(61, 54, 84, 0.85);
             backdrop-filter: blur(16px);
             padding: 14px 28px;
             border-radius: 12px;
             font-size: 14px;
-            border: 1px solid rgba(255,255,255,0.08);
+            color: #e8e4e2;
+            border: 1px solid rgba(232, 228, 226, 0.1);
             transition: transform 0.4s ease;
             pointer-events: none;
             opacity: 0;
